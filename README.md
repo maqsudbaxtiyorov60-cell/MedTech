@@ -1,0 +1,2 @@
+# MedTech
+Med navbat platformasi
